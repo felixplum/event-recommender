@@ -1,0 +1,3 @@
+include README.md config.example.yaml
+recursive-include deploy *
+recursive-include tests/fixtures *
