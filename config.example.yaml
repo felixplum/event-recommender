@@ -1,0 +1,18 @@
+sources:
+  - name: Merlin Stuttgart
+    url: https://merlinstuttgart.de/
+    enabled: true
+
+interest_rules: |
+  Replace this text with your interests. For example:
+  I am interested in concerts, improvised theatre, readings, and family events
+  in Stuttgart. Exclude events that require a membership.
+
+telegram_chat_id: "123456789"
+model: mistral-large-latest
+timezone: Europe/Berlin
+request_timeout_seconds: 30
+max_http_attempts: 3
+max_html_chars: 100000
+max_events_per_source: 200
+assessment_batch_size: 20
